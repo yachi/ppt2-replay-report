@@ -1,0 +1,1983 @@
+[
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "gap window > 4 s",
+  "detail": "NEXT queue unread/stalled 16.60 s from 565.73 s; B events spliced (D2/D3)",
+  "t_s": 565.73
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "gap window > 4 s",
+  "detail": "NEXT queue unread/stalled 12.03 s from 2403.03 s; B events spliced (D2/D3)",
+  "t_s": 2403.03
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "gap window > 4 s",
+  "detail": "NEXT queue unread/stalled 13.37 s from 3591.23 s; B events spliced (D2/D3)",
+  "t_s": 3591.23
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "bad bag",
+  "detail": "30 of 135 bags not a permutation (spawn index [714, 721, 728, 735, 742, 749, 756, 763, 777, 784, 791, 798, 805, 812, 819, 826, 833, 840, 847, 854, 861, 868, 875, 889, 896, 903, 917, 924, 931, 938]); anomalies ['double shift k=2 at frame 1715', 'double shift k=2 at frame 1922', 'double shift k=2 at frame 1945', 'double shift k=2 at frame 2096', 'double shift k=2 at frame 5576', 'double shift k=3 at frame 9355', 'double shift k=2 at frame 9466', 'quad shift k=4 at frame 10108', 'double shift k=4 at frame 10108', 'double shift k=3 at frame 12433']",
+  "t_s": 247.57
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "bad bag",
+  "detail": "68 of 103 bags not a permutation (spawn index [154, 161, 175, 182, 196, 203, 210, 217, 224, 231, 252, 259, 266, 273, 280, 287, 294, 301, 308, 315, 329, 336, 343, 350, 357, 364, 371, 385, 392, 399, 406, 413, 420, 427, 434, 448, 455, 462, 469, 476, 490, 497, 504, 511, 518, 525, 532, 553, 560, 567, 574, 581, 588, 595, 602, 609, 616, 623, 630, 637, 644, 658, 665, 679, 686, 693, 700, 707]); anomalies ['double shift k=2 at frame 116', 'double shift k=2 at frame 158', 'double shift k=2 at frame 237', 'double shift k=2 at frame 260', 'double shift k=2 at frame 367', 'double shift k=2 at frame 382', 'double shift k=2 at frame 530', 'double shift k=2 at frame 880', 'double shift k=2 at frame 1050', 'double shift k=2 at frame 1146', 'double shift k=2 at frame 1173', 'double shift k=2 at frame 1330', 'double shift k=2 at frame 1678', 'double shift k=2 at frame 1939', 'double shift k=3 at frame 2342', 'double shift k=2 at frame 2378', 'double shift k=2 at frame 2770', 'double shift k=3 at frame 2815', 'double shift k=2 at frame 3336', 'double shift k=3 at frame 3840', 'double shift k=2 at frame 4061', 'double shift k=2 at frame 4326', 'double shift k=2 at frame 4575', 'double shift k=2 at frame 4791', 'double shift k=2 at frame 4936', 'double shift k=2 at frame 5073', 'double shift k=2 at frame 5184', 'double shift k=2 at frame 5548', 'double shift k=2 at frame 5684', 'double shift k=2 at frame 5765', 'double shift k=2 at frame 5872', 'double shift k=2 at frame 5916', 'double shift k=2 at frame 6005', 'double shift k=2 at frame 6195', 'double shift k=2 at frame 6538', 'double shift k=2 at frame 6733', 'double shift k=2 at frame 6912', 'double shift k=2 at frame 6986', 'double shift k=2 at frame 7801', 'double shift k=3 at frame 8389', 'double shift k=2 at frame 8478', 'double shift k=2 at frame 8574', 'double shift k=3 at frame 8593', 'double shift k=2 at frame 8707']",
+  "t_s": 2339.17
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "bad bag",
+  "detail": "136 of 200 bags not a permutation (spawn index [336, 343, 350, 357, 364, 371, 385, 392, 399, 406, 413, 420, 427, 441, 455, 462, 469, 476, 483, 490, 497, 504, 511, 518, 525, 532, 539, 546, 553, 560, 567, 581, 588, 595, 602, 609, 616, 623, 630, 637, 644, 651, 658, 672, 679, 686, 693, 700, 714, 721, 728, 735, 742, 749, 763, 770, 777, 784, 791, 805, 812, 819, 826, 833, 840, 847, 854, 861, 868, 875, 882, 896, 903, 917, 931, 938, 945, 952, 973, 980, 987, 994, 1001, 1008, 1015, 1022, 1029, 1036, 1043, 1050, 1057, 1064, 1071, 1078, 1085, 1099, 1106, 1113, 1120, 1127, 1134, 1141, 1148, 1155, 1162, 1169, 1176, 1183, 1190, 1197, 1204, 1211, 1218, 1225, 1232, 1239, 1246, 1253, 1260, 1267, 1281, 1288, 1295, 1302, 1309, 1316, 1323, 1330, 1337, 1344, 1351, 1358, 1365, 1372, 1379, 1393]); anomalies ['double shift k=2 at frame 283', 'double shift k=2 at frame 433', 'double shift k=2 at frame 1551', 'double shift k=3 at frame 1805', 'double shift k=2 at frame 2956', 'double shift k=2 at frame 3524', 'quad shift k=4 at frame 5085', 'double shift k=4 at frame 5085', 'double shift k=2 at frame 5301', 'double shift k=2 at frame 5680', 'queue I-misread corrected at shift k=3, frame 6646: slot 4 I->J', 'double shift k=3 at frame 6646', 'double shift k=2 at frame 7782', 'double shift k=2 at frame 8084', 'double shift k=2 at frame 9508', 'double shift k=2 at frame 9999', 'double shift k=2 at frame 10389', 'double shift k=2 at frame 11483', 'double shift k=2 at frame 11910', 'double shift k=2 at frame 12232', 'double shift k=2 at frame 13037', 'quad shift k=4 at frame 13137', 'double shift k=4 at frame 13137', 'double shift k=3 at frame 13695', 'double shift k=2 at frame 14235', 'double shift k=2 at frame 15778', 'double shift k=2 at frame 16021', 'double shift k=2 at frame 18328', 'double shift k=2 at frame 19491']",
+  "t_s": 3437.4
+ },
+ {
+  "id": "ly00",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsmini at 234.63 s typed as a plain clear",
+  "t_s": 234.63
+ },
+ {
+  "id": "ly00",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 81.47 s",
+  "t_s": 81.47
+ },
+ {
+  "id": "ly00",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tsmini) vs banner T-SPIN Double at 91.67 s",
+  "t_s": 91.67
+ },
+ {
+  "id": "ly01",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tss at 508.3 s typed as a plain clear",
+  "t_s": 508.3
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner without a clear",
+  "detail": "T-SPIN Double banner at 569.44 s, no A clear matched (added by R/build.py)",
+  "t_s": 569.44
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner without a clear",
+  "detail": "T-SPIN Double banner at 572.67 s, no A clear matched (added by R/build.py)",
+  "t_s": 572.67
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner without a clear",
+  "detail": "T-SPIN Double banner at 579.47 s, no A clear matched (added by R/build.py)",
+  "t_s": 579.47
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 258.3 s",
+  "t_s": 258.3
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 3 lines (triple) vs banner T-SPIN Single at 361.63 s",
+  "t_s": 361.63
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tsmini) vs banner T-SPIN Double at 403.37 s",
+  "t_s": 403.37
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (single) vs banner T-SPIN Triple at 429.57 s",
+  "t_s": 429.57
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsmini at 541.63 s typed as a plain clear",
+  "t_s": 541.63
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 547.73 s",
+  "t_s": 547.73
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Double at 565.73 s",
+  "t_s": 565.73
+ },
+ {
+  "id": "ly02",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 749.43 s",
+  "t_s": 749.43
+ },
+ {
+  "id": "ly02",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (single) vs banner T-SPIN Triple at 774.97 s",
+  "t_s": 774.97
+ },
+ {
+  "id": "ly02",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 807.47 s",
+  "t_s": 807.47
+ },
+ {
+  "id": "ly03",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsmini at 893.77 s typed as a plain clear",
+  "t_s": 893.77
+ },
+ {
+  "id": "ly03",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Triple at 993.23 s",
+  "t_s": 993.23
+ },
+ {
+  "id": "ly03",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsmini at 1079.43 s typed as a plain clear",
+  "t_s": 1079.43
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsd at 1095.6 s typed as a plain clear",
+  "t_s": 1095.6
+ },
+ {
+  "id": "ly05",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tss at 1349.5 s typed as a plain clear",
+  "t_s": 1349.5
+ },
+ {
+  "id": "ly05",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (single) vs banner T-SPIN Double at 1374.63 s",
+  "t_s": 1374.63
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Double at 1308.9 s",
+  "t_s": 1308.9
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsd at 1388.27 s typed as a plain clear",
+  "t_s": 1388.27
+ },
+ {
+  "id": "ly06",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Double at 1586.2 s",
+  "t_s": 1586.2
+ },
+ {
+  "id": "ly06",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Single at 1614.8 s",
+  "t_s": 1614.8
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Double at 1857.13 s",
+  "t_s": 1857.13
+ },
+ {
+  "id": "ly09",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Double at 1820.67 s",
+  "t_s": 1820.67
+ },
+ {
+  "id": "ly09",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 1855.9 s",
+  "t_s": 1855.9
+ },
+ {
+  "id": "ly09",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (single) vs banner T-SPIN Double at 1996.77 s",
+  "t_s": 1996.77
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Double at 2149.17 s",
+  "t_s": 2149.17
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsmini at 2186.3 s typed as a plain clear",
+  "t_s": 2186.3
+ },
+ {
+  "id": "ly11",
+  "player": "p2",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tss at 2127.6 s typed as a plain clear",
+  "t_s": 2127.6
+ },
+ {
+  "id": "ly11",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 2154.37 s",
+  "t_s": 2154.37
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "banner without a clear",
+  "detail": "T-SPIN Double banner at 2412.7 s, no A clear matched (added by R/build.py)",
+  "t_s": 2412.7
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (single) vs banner T-SPIN Double at 2351.57 s",
+  "t_s": 2351.57
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tss at 2364.63 s typed as a plain clear",
+  "t_s": 2364.63
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsmini at 2396.73 s typed as a plain clear",
+  "t_s": 2396.73
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Double at 2403.03 s",
+  "t_s": 2403.03
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 2373.8 s",
+  "t_s": 2373.8
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 2648.7 s",
+  "t_s": 2648.7
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Triple at 2829.17 s",
+  "t_s": 2829.17
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Double at 3171.03 s",
+  "t_s": 3171.03
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Triple at 3281.9 s",
+  "t_s": 3281.9
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 2848.77 s",
+  "t_s": 2848.77
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tsmini) vs banner T-SPIN Triple at 2857.77 s",
+  "t_s": 2857.77
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (single) vs banner T-SPIN Triple at 2995.73 s",
+  "t_s": 2995.73
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 3313.17 s",
+  "t_s": 3313.17
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 3402.73 s",
+  "t_s": 3402.73
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tss at 3626.33 s typed as a plain clear",
+  "t_s": 3626.33
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "banner without a clear",
+  "detail": "T-SPIN Double banner at 3600.03 s, no A clear matched (added by R/build.py)",
+  "t_s": 3600.03
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 4 lines (quad) vs banner T-SPIN Double at 3591.23 s",
+  "t_s": 3591.23
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 3695.77 s",
+  "t_s": 3695.77
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "banner/type disagreement",
+  "detail": "A clear 1 lines (tss) vs banner T-SPIN Triple at 3815.07 s",
+  "t_s": 3815.07
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tss at 3853.6 s typed as a plain clear",
+  "t_s": 3853.6
+ },
+ {
+  "id": "ly00",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 129.4
+ },
+ {
+  "id": "ly00",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 179.8
+ },
+ {
+  "id": "ly00",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 179.63 s, dropped double-logs [179.47]",
+  "t_s": 180.0
+ },
+ {
+  "id": "ly00",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 181.0
+ },
+ {
+  "id": "ly00",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 199.5
+ },
+ {
+  "id": "ly00",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 199.4 s, dropped double-logs [199.07, 199.27]",
+  "t_s": 199.8
+ },
+ {
+  "id": "ly00",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 15.13 s, dropped double-logs [14.9]",
+  "t_s": 15.3
+ },
+ {
+  "id": "ly00",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 80.6
+ },
+ {
+  "id": "ly00",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 80.7 s, dropped double-logs [80.17, 80.43]",
+  "t_s": 80.8
+ },
+ {
+  "id": "ly00",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 86.0
+ },
+ {
+  "id": "ly00",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 86.0 s, dropped double-logs []",
+  "t_s": 86.2
+ },
+ {
+  "id": "ly01",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 250.33 s, dropped double-logs [250.17, 250.47]",
+  "t_s": 250.5
+ },
+ {
+  "id": "ly01",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 251.7
+ },
+ {
+  "id": "ly01",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 253.07 s, dropped double-logs [252.83]",
+  "t_s": 253.3
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 330.6
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 330.23 s, dropped double-logs []",
+  "t_s": 330.8
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 332.9 s, dropped double-logs [332.7, 333.03]",
+  "t_s": 333.1
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 335.8
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 335.7 s, dropped double-logs []",
+  "t_s": 336.0
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 407.4
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 407.43 s, dropped double-logs []",
+  "t_s": 407.7
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 408.6
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 407.43 s, dropped double-logs []",
+  "t_s": 409.4
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 534.8
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 535.0
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 534.63 s, dropped double-logs []",
+  "t_s": 535.2
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 536.0
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 537.37 s, dropped double-logs [537.17]",
+  "t_s": 537.6
+ },
+ {
+  "id": "ly01",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 640.3
+ },
+ {
+  "id": "ly02",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 700.23 s, dropped double-logs [700.03]",
+  "t_s": 700.4
+ },
+ {
+  "id": "ly02",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 799.97 s, dropped double-logs []",
+  "t_s": 800.1
+ },
+ {
+  "id": "ly02",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 803.13 s, dropped double-logs []",
+  "t_s": 803.3
+ },
+ {
+  "id": "ly02",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 805.6 s, dropped double-logs [805.37]",
+  "t_s": 805.8
+ },
+ {
+  "id": "ly02",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 808.37 s, dropped double-logs []",
+  "t_s": 808.7
+ },
+ {
+  "id": "ly02",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 811.67 s, dropped double-logs [811.5]",
+  "t_s": 811.8
+ },
+ {
+  "id": "ly02",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 752.5 s, dropped double-logs []",
+  "t_s": 752.7
+ },
+ {
+  "id": "ly03",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 826.3 s, dropped double-logs []",
+  "t_s": 826.5
+ },
+ {
+  "id": "ly03",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 827.7
+ },
+ {
+  "id": "ly03",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 964.0
+ },
+ {
+  "id": "ly03",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 971.9
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 927.57 s, dropped double-logs [927.3]",
+  "t_s": 927.8
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 930.47 s, dropped double-logs [930.33]",
+  "t_s": 930.7
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 972.0 s, dropped double-logs [971.8, 972.2]",
+  "t_s": 972.2
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 973.4
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 976.9 s, dropped double-logs []",
+  "t_s": 977.1
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 978.3
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 979.6 s, dropped double-logs []",
+  "t_s": 979.8
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 981.0
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1074.9
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 1074.7 s, dropped double-logs [1074.5]",
+  "t_s": 1075.2
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1076.1
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 1089.37 s, dropped double-logs []",
+  "t_s": 1089.6
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1095.6 s, dropped double-logs [1095.4, 1095.73]",
+  "t_s": 1095.8
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 1097.67 s, dropped double-logs [1097.43, 1097.87]",
+  "t_s": 1097.9
+ },
+ {
+  "id": "ly04",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1111.83 s, dropped double-logs [1111.6, 1111.97]",
+  "t_s": 1112.0
+ },
+ {
+  "id": "ly04",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 1124.4 s, dropped double-logs [1124.23]",
+  "t_s": 1124.6
+ },
+ {
+  "id": "ly05",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1137.5 s, dropped double-logs [1137.3]",
+  "t_s": 1137.7
+ },
+ {
+  "id": "ly05",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1390.9
+ },
+ {
+  "id": "ly05",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1391.2
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1216.2 s, dropped double-logs [1216.0, 1216.47]",
+  "t_s": 1216.4
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1218.27 s, dropped double-logs [1218.13, 1218.4]",
+  "t_s": 1218.5
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1256.1
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 1255.93 s, dropped double-logs [1255.67]",
+  "t_s": 1256.3
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 1258.67 s, dropped double-logs [1258.4]",
+  "t_s": 1258.9
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1388.47 s, dropped double-logs [1388.27]",
+  "t_s": 1388.7
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 1391.27 s, dropped double-logs []",
+  "t_s": 1391.5
+ },
+ {
+  "id": "ly05",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1392.6
+ },
+ {
+  "id": "ly06",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1475.4
+ },
+ {
+  "id": "ly06",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1529.1
+ },
+ {
+  "id": "ly06",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1567.53 s, dropped double-logs [1567.33]",
+  "t_s": 1567.7
+ },
+ {
+  "id": "ly06",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1568.9
+ },
+ {
+  "id": "ly06",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1570.9
+ },
+ {
+  "id": "ly06",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 1570.7 s, dropped double-logs [1570.4]",
+  "t_s": 1571.2
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1407.6 s, dropped double-logs [1407.4, 1407.77]",
+  "t_s": 1407.8
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1409.8
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 1409.83 s, dropped double-logs []",
+  "t_s": 1410.0
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1437.2
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 1437.07 s, dropped double-logs [1436.9]",
+  "t_s": 1437.6
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1439.9
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 1439.73 s, dropped double-logs []",
+  "t_s": 1440.2
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1441.1
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1442.7
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 1442.5 s, dropped double-logs [1442.17, 1442.37]",
+  "t_s": 1442.9
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 1445.07 s, dropped double-logs []",
+  "t_s": 1445.4
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1529.1
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 1528.97 s, dropped double-logs [1528.77]",
+  "t_s": 1529.3
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1530.3
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 2.3 s long; pcmap: PC = clear at 1641.53 s, dropped double-logs [1641.23, 1641.7]",
+  "t_s": 1641.7
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 1641.53 s, dropped double-logs [1641.23, 1641.7]",
+  "t_s": 1642.9
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1650.23 s, dropped double-logs [1650.1, 1650.43]",
+  "t_s": 1650.4
+ },
+ {
+  "id": "ly06",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1651.6
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1664.07 s, dropped double-logs [1663.87]",
+  "t_s": 1664.2
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1665.4
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1666.8 s, dropped double-logs [1666.57]",
+  "t_s": 1666.9
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1668.1
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1669.7
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 1669.53 s, dropped double-logs []",
+  "t_s": 1670.0
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 1672.83 s, dropped double-logs [1672.63]",
+  "t_s": 1673.0
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1674.0
+ },
+ {
+  "id": "ly08",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1686.07 s, dropped double-logs [1685.87, 1686.23]",
+  "t_s": 1686.2
+ },
+ {
+  "id": "ly08",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 1704.1 s, dropped double-logs [1704.3]",
+  "t_s": 1704.3
+ },
+ {
+  "id": "ly08",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 1736.97 s, dropped double-logs [1736.7]",
+  "t_s": 1737.3
+ },
+ {
+  "id": "ly08",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1743.03 s, dropped double-logs [1742.87]",
+  "t_s": 1743.2
+ },
+ {
+  "id": "ly08",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1744.4
+ },
+ {
+  "id": "ly08",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1746.0
+ },
+ {
+  "id": "ly08",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 1745.87 s, dropped double-logs []",
+  "t_s": 1746.2
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1759.1
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 1758.93 s, dropped double-logs []",
+  "t_s": 1759.3
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1762.1 s, dropped double-logs [1761.9]",
+  "t_s": 1762.3
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1763.5
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1798.7 s, dropped double-logs []",
+  "t_s": 1798.9
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 1800.1
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2006.7 s, dropped double-logs [2006.57, 2006.83]",
+  "t_s": 2006.9
+ },
+ {
+  "id": "ly09",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2008.1
+ },
+ {
+  "id": "ly09",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 1990.77 s, dropped double-logs [1990.6, 1990.97]",
+  "t_s": 1991.0
+ },
+ {
+  "id": "ly09",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2041.5
+ },
+ {
+  "id": "ly09",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2043.0
+ },
+ {
+  "id": "ly09",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2044.0
+ },
+ {
+  "id": "ly10",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2073.47 s, dropped double-logs [2073.3]",
+  "t_s": 2073.6
+ },
+ {
+  "id": "ly10",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2076.7 s, dropped double-logs []",
+  "t_s": 2076.8
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2109.87 s, dropped double-logs [2109.67]",
+  "t_s": 2110.0
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2169.3
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2169.2 s, dropped double-logs [2169.03]",
+  "t_s": 2169.5
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2195.4
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 2195.47 s, dropped double-logs []",
+  "t_s": 2195.7
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 2195.47 s, dropped double-logs []",
+  "t_s": 2197.4
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2200.7
+ },
+ {
+  "id": "ly11",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 2200.33 s, dropped double-logs []",
+  "t_s": 2201.0
+ },
+ {
+  "id": "ly11",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2147.0
+ },
+ {
+  "id": "ly11",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 2146.87 s, dropped double-logs []",
+  "t_s": 2147.3
+ },
+ {
+  "id": "ly11",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2149.7
+ },
+ {
+  "id": "ly11",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2149.6 s, dropped double-logs [2149.37]",
+  "t_s": 2149.9
+ },
+ {
+  "id": "ly12",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2216.57 s, dropped double-logs []",
+  "t_s": 2216.7
+ },
+ {
+  "id": "ly12",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2217.9
+ },
+ {
+  "id": "ly12",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2218.57 s, dropped double-logs [2218.33, 2218.83]",
+  "t_s": 2218.7
+ },
+ {
+  "id": "ly12",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2219.9
+ },
+ {
+  "id": "ly12",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2248.6
+ },
+ {
+  "id": "ly12",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2248.5 s, dropped double-logs [2248.3]",
+  "t_s": 2248.8
+ },
+ {
+  "id": "ly12",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2249.8
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2341.77 s, dropped double-logs []",
+  "t_s": 2342.4
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2425.0
+ },
+ {
+  "id": "ly13",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 2562.77 s, dropped double-logs [2562.47, 2562.9]",
+  "t_s": 2563.0
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 2367.57 s, dropped double-logs [2367.3]",
+  "t_s": 2367.8
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2427.8
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2449.73 s, dropped double-logs [2449.43]",
+  "t_s": 2450.1
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2452.6
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2452.57 s, dropped double-logs [2452.17, 2452.43]",
+  "t_s": 2452.8
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2454.6
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2454.63 s, dropped double-logs []",
+  "t_s": 2454.8
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2629.8
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2629.63 s, dropped double-logs [2629.37]",
+  "t_s": 2630.0
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2631.9
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2631.73 s, dropped double-logs [2631.3]",
+  "t_s": 2632.1
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2634.7
+ },
+ {
+  "id": "ly13",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2634.53 s, dropped double-logs []",
+  "t_s": 2634.9
+ },
+ {
+  "id": "ly14",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2647.37 s, dropped double-logs []",
+  "t_s": 2647.6
+ },
+ {
+  "id": "ly14",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2650.6
+ },
+ {
+  "id": "ly14",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2650.8
+ },
+ {
+  "id": "ly14",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 2650.43 s, dropped double-logs [2650.13]",
+  "t_s": 2651.0
+ },
+ {
+  "id": "ly14",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2651.8
+ },
+ {
+  "id": "ly14",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2755.9
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2663.8 s, dropped double-logs [2663.63]",
+  "t_s": 2664.0
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2665.2
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2786.7
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 2786.5 s, dropped double-logs [2786.27]",
+  "t_s": 2787.0
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2789.3
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.9 s long; pcmap: PC = clear at 2789.27 s, dropped double-logs []",
+  "t_s": 2789.6
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2791.9
+ },
+ {
+  "id": "ly14",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 2792.0 s, dropped double-logs []",
+  "t_s": 2792.1
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 2804.97 s, dropped double-logs [2804.8, 2805.2]",
+  "t_s": 2805.1
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2806.3
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3022.3
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3122.5
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3171.6
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3229.2
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3229.4
+ },
+ {
+  "id": "ly15",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3336.6
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2930.8
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.6 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 2931.5
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3032.3
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 3032.17 s, dropped double-logs [3031.87]",
+  "t_s": 3032.6
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3039.03 s, dropped double-logs [3038.83, 3039.23]",
+  "t_s": 3039.2
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 3041.8 s, dropped double-logs []",
+  "t_s": 3042.1
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3164.97 s, dropped double-logs [3164.77]",
+  "t_s": 3165.1
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 3167.63 s, dropped double-logs [3167.43]",
+  "t_s": 3167.8
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3326.53 s, dropped double-logs []",
+  "t_s": 3326.7
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3440.27 s, dropped double-logs [3440.07]",
+  "t_s": 3440.4
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3441.6
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3450.2 s, dropped double-logs [3450.03, 3450.37]",
+  "t_s": 3450.4
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3500.9
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3612.13 s, dropped double-logs [3611.9]",
+  "t_s": 3612.3
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3613.5
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3641.43 s, dropped double-logs [3641.27]",
+  "t_s": 3641.6
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3642.8
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 3644.77 s, dropped double-logs []",
+  "t_s": 3645.1
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3644.77 s, dropped double-logs []",
+  "t_s": 3646.5
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3647.7
+ },
+ {
+  "id": "ly16",
+  "player": "p1",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3921.7
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3755.5 s, dropped double-logs [3755.33]",
+  "t_s": 3755.7
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3769.5
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 3769.5 s, dropped double-logs [3769.13, 3769.37]",
+  "t_s": 3769.7
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3770.7
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.2 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3838.7
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.0 s long; pcmap: PC = clear at 3838.53 s, dropped double-logs [3838.37]",
+  "t_s": 3839.0
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3839.9
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 3899.9 s, dropped double-logs [3899.63]",
+  "t_s": 3900.1
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3930.6 s, dropped double-logs [3930.33]",
+  "t_s": 3930.8
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 3933.4 s, dropped double-logs [3933.2]",
+  "t_s": 3933.6
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.3 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 3948.7
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 4032.5 s, dropped double-logs [4032.3]",
+  "t_s": 4032.7
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 4078.93 s, dropped double-logs [4078.7]",
+  "t_s": 4079.1
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 4080.3
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 0.1 s long; pcmap: rejected (< 0.9 s: banner tail or effect?); not counted as a PC",
+  "t_s": 4081.6
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.1 s long; pcmap: PC = clear at 4081.63 s, dropped double-logs []",
+  "t_s": 4081.8
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.3 s long; pcmap: PC = clear at 4084.23 s, dropped double-logs [4083.97]",
+  "t_s": 4084.4
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "PC banner onset",
+  "detail": "PERFECT CLEAR banner onset, 1.2 s long; pcmap: PC = clear at 4087.5 s, dropped double-logs [4087.17, 4087.63]",
+  "t_s": 4087.7
+ },
+ {
+  "id": "ly03",
+  "player": "p2",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.13 s before the KO)",
+  "t_s": 1098.73
+ },
+ {
+  "id": "ly07",
+  "player": "p1",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.10 s before the KO)",
+  "t_s": 1673.6
+ },
+ {
+  "id": "ly12",
+  "player": "p1",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.10 s before the KO)",
+  "t_s": 2329.43
+ },
+ {
+  "id": "ly15",
+  "player": "p2",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.13 s before the KO)",
+  "t_s": 3428.4
+ },
+ {
+  "id": "ly16",
+  "player": "p2",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.20 s before the KO)",
+  "t_s": 4088.73
+ }
+]
