@@ -1,0 +1,27 @@
+[
+ {
+  "id": "ly15",
+  "side": "p2",
+  "op": "setpc",
+  "t": 2930.47,
+  "was": [
+   "double",
+   2,
+   0
+  ],
+  "pc": true,
+  "source": "PC banner onsets at 2930.8 s (0.1 s) and 2931.5 s (0.6 s), both under pcmap's 0.9 s floor, are one PERFECT CLEAR banner on screen from ~2930.6 to ~2932.0 s; the board is empty after the double at 2930.47 and the score steps 240735 -> 245271 (frame sheet 2929.6-2932.8 s, 5 fps). Every other short onset lies within 1.2 s of an accepted PC or on a board of 70+ lit cells"
+ },
+ {
+  "id": "ly15",
+  "side": "p2",
+  "op": "remove",
+  "t": 2930.7,
+  "was": [
+   "double",
+   2,
+   0
+  ],
+  "source": "phantom second log of the PERFECT CLEAR double at 2930.47 (the frames show one clear, then the banner on an empty board; no piece lands between)"
+ }
+]

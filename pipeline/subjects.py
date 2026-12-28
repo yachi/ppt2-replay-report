@@ -22,6 +22,9 @@ class Subject:
     short: str           # table column label
     channel: str
     description: str     # the overview's <meta name="description">
+    # whose channel `channel` is, when it is not the player's own (an AI shown on its author's
+    # channel); empty means the player's own channel
+    channel_name: str = ""
     notes: dict = field(default_factory=dict)  # NOTE_SLOTS -> HTML; missing slots are empty
     # games.csv dataset id -> one HTML <li>; printed only where that dataset's games are shown. A key
     # with no dataset in games.csv raises at render time (pipeline.ppt2_page.render_all)
@@ -709,7 +712,34 @@ YUKUN = Subject(
                              "用 NEXT 隊列重數全部 216 個玩家局嘅粒數，198 個同表一樣，16 個差一粒，2 個係 NEXT 隊列讀唔清嘅局；差一粒嗰 16 個入面 6 個係睇片改過嘅（最後一粒喺 KO 嗰格先鎖低，重數嘅規則唔計佢），其餘 10 個冇跟住改，嗰啲玩家局嘅粒數可能差一粒。</li>",
     })
 
-SUBJECTS = (SYAKEGOHAN, AMEMIYA, UYESHOTA, NARIKURA, YUKUN)
+RAID = Subject(
+    slug="raid", me="raid", display="raid（tomotomo 嘅 Tetris AI）", short="raid",
+    channel="https://www.youtube.com/@tomotomo", channel_name="tomotomo",
+    description="tomotomo 自己寫嘅 Tetris AI「raid」喺 ぷよぷよテトリス２ 對 AI「ほいこ」嘅 Tetris 對戰數據，"
+                "由 YouTube 影片逐格抽出，每一局都有影片連結。",
+    notes={
+        "hand": "呢批局淨係改咗一個俾特效遮住嘅 PERFECT CLEAR（2 個事件）；抽取器標記嘅其餘 67 個可疑位"
+                "（37 個 T-spin 字幕同清行行數對唔上、14 個 T-spin 冇字幕、5 個字幕冇清行、5 粒贏家 KO 粒、"
+                "3 段超過 4 秒嘅空檔、3 個 7-bag 對唔上嘅玩家局）未逐格睇片，數字係抽取器嘅輸出。",
+        "ren": "最長 REN 由清行次序計（連續清行次數減一），冇逐局對 REN 字幕，抽取器斷開嘅位係下限。",
+        "extra": "<li><strong>兩邊都係 AI。</strong>raid 係 tomotomo 自己寫嘅 Tetris AI（片嘅簡介講明佢只用 NEXT 5 粒、所有動作理論上人都做得到）；"
+                 "對手 ほいこ 係另一個 AI，片名叫「チートモードほいこ」，用選項大幅加強過。"
+                 "兩邊都唔係真人，數字唔好同真人玩家比較。</li>",
+    },
+    dataset_notes={
+        "upload-2026-12-28": "<li><strong>2026-12-28 上載，raid vs チートモードほいこ 10先。</strong>"
+                             "合共 17 局，raid 7-10，勝負全部同畫面 WIN 計數對過。"
+                             "呢條片個畫面比其他片大少少（每格 16 像素，其他片係 15.7），"
+                             "所以抽取之前縮放到同其他片一樣嘅位置，格線對返一像素之內。"
+                             "成條片冇見過 Mini 字幕，所以 Mini T-spin 一個都冇數到。"
+                             "PERFECT CLEAR 字幕 216 個起點：117 個夠長、有清行對到，照計；"
+                             "99 個短過 0.9 秒嘅，74 個係前後 1.2 秒內一個已計 PC 嘅閃爍，"
+                             "23 個出現時個板仲有七十幾格以上；剩低兩段係同一個字幕（ly15 ほいこ 2930.5 秒），睇片見到係真 PC，已經改返。"
+                             "用 NEXT 隊列重數全部 34 個玩家局嘅粒數，18 個同表一樣，4 個差一粒，"
+                             "12 個係 NEXT 隊列讀唔清嘅局（其中 8 個係 ほいこ），冇跟住改。</li>",
+    })
+
+SUBJECTS = (SYAKEGOHAN, AMEMIYA, UYESHOTA, NARIKURA, YUKUN, RAID)
 
 
 def by_slug(slug):

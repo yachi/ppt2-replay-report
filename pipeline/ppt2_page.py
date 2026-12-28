@@ -388,7 +388,7 @@ def render(games, s):
         f"<style>{CSS}</style>{HEAD_JS}</head><body><div class='wrap'>",
         "<p class='kicker'>PUYO PUYO TETRIS 2 · 影片抽取 · 唔喺證明鏈入面</p>",
         f"<h1>{s.display}PPT2 對戰數據</h1>",
-        f"<p>由 <a href='{s.channel}' target='_blank' rel='noopener'>{s.me} 個 YouTube 頻道</a> "
+        f"<p>由 <a href='{s.channel}' target='_blank' rel='noopener'>{s.channel_name or s.me} 個 YouTube 頻道</a> "
         f"{len(videos)} 條片入面搵到 <strong>{len(games)}</strong> 局 Tetris 對 Tetris，"
         f"計入 <strong>{len(inc)}</strong> 局（剔除 {n_ex} 局）。{s.me} 戰績 "
         f"<strong>{int(me_all['won'])}–{int(opp_all['won'])}</strong>，PPS {_fl(ra['PPS'], 3)} 對 "
