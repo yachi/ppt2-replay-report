@@ -1,0 +1,90 @@
+[
+ {
+  "id": "h003",
+  "player": "p1",
+  "field_or_issue": "bad bag",
+  "detail": "8 of 23 bags not a permutation (spawn index [98, 105, 112, 119, 126, 133, 140, 147]); anomalies ['double shift k=2 at frame 750', 'queue slot-5 re-read at frame 980: I->J', 'double shift k=3 at frame 1569']",
+  "t_s": 321.53,
+  "n": 0
+ },
+ {
+  "id": "h002",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tss at 295.97 s typed as a plain clear [tsb-hint-v1] one score jump +780 at 296.2 s: fits plain single only",
+  "t_s": 295.97,
+  "n": 1
+ },
+ {
+  "id": "h031",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tsmini at 2616.6 s typed as a plain clear [tsb-hint-v1] one score jump +600 at 2617.1 s: fits both or neither",
+  "t_s": 2616.6,
+  "n": 2
+ },
+ {
+  "id": "h033",
+  "player": "p1",
+  "field_or_issue": "T-spin without a banner",
+  "detail": "A tss at 2749.53 s typed as a plain clear [tsb-hint-v1] one score jump +776 at 2749.7 s: fits plain single only",
+  "t_s": 2749.53,
+  "n": 3
+ },
+ {
+  "id": "h003",
+  "player": "p2",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.23 s before the KO) [audit sample of ko-flat-v1: score 113232 at the last spawn (409.40 s) and still 113232 after the KO (409.63 s): nothing locked]",
+  "t_s": 409.63,
+  "n": 5
+ },
+ {
+  "id": "h012",
+  "player": "p1",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.27 s before the KO)",
+  "t_s": 1487.9,
+  "n": 7
+ },
+ {
+  "id": "h013",
+  "player": "p2",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.30 s before the KO)",
+  "t_s": 1560.47,
+  "n": 8
+ },
+ {
+  "id": "h015",
+  "player": "p2",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.20 s before the KO)",
+  "t_s": 1623.83,
+  "n": 9
+ },
+ {
+  "id": "h022",
+  "player": "p1",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.87 s before the KO)",
+  "t_s": 2052.9,
+  "n": 12
+ },
+ {
+  "id": "h031",
+  "player": "p1",
+  "field_or_issue": "winner KO piece not counted",
+  "detail": "R/kofinal.py: no clear flash and no next spawn by KO+3 frames; a piece locking on the KO frame would be missed (last spawn 0.27 s before the KO)",
+  "t_s": 2627.53,
+  "n": 14
+ },
+ {
+  "id": "h022",
+  "player": "p1",
+  "field_or_issue": "KO-tail score jump",
+  "detail": "score +1970 at 2052.3 s (KO 2052.9 s) with no chain clear event (tetrio/cseq.json) matched",
+  "t_s": 2052.3,
+  "n": 17
+ }
+]

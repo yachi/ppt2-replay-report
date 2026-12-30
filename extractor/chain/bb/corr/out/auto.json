@@ -1,0 +1,88 @@
+{
+ "rule_version": [
+  "ko-flat-v1",
+  "tsb-hint-v1"
+ ],
+ "no_change": [
+  {
+   "group": "g0",
+   "n": 4,
+   "id": "h002",
+   "player": "p2",
+   "rule": "ko-flat-v1",
+   "why": "score 60778 at the last spawn (313.63 s) and still 60778 after the KO (313.83 s): nothing locked"
+  },
+  {
+   "group": "g0",
+   "n": 6,
+   "id": "h006",
+   "player": "p2",
+   "rule": "ko-flat-v1",
+   "why": "score 21770 at the last spawn (1012.77 s) and still 21770 after the KO (1012.90 s): nothing locked"
+  },
+  {
+   "group": "g0",
+   "n": 10,
+   "id": "h017",
+   "player": "p2",
+   "rule": "ko-flat-v1",
+   "why": "score 110737 at the last spawn (1753.97 s) and still 110737 after the KO (1754.20 s): nothing locked"
+  },
+  {
+   "group": "g0",
+   "n": 11,
+   "id": "h021",
+   "player": "p2",
+   "rule": "ko-flat-v1",
+   "why": "score 143094 at the last spawn (2018.46 s) and still 143094 after the KO (2019.03 s): nothing locked"
+  },
+  {
+   "group": "g0",
+   "n": 13,
+   "id": "h023",
+   "player": "p2",
+   "rule": "ko-flat-v1",
+   "why": "score 120469 at the last spawn (2152.16 s) and still 120469 after the KO (2152.33 s): nothing locked"
+  },
+  {
+   "group": "g0",
+   "n": 15,
+   "id": "h033",
+   "player": "p1",
+   "rule": "ko-flat-v1",
+   "why": "score 35681 at the last spawn (2764.03 s) and still 35681 after the KO (2764.13 s): nothing locked"
+  },
+  {
+   "group": "g0",
+   "n": 16,
+   "id": "h034",
+   "player": "p2",
+   "rule": "ko-flat-v1",
+   "why": "score 56066 at the last spawn (2816.46 s) and still 56066 after the KO (2816.63 s): nothing locked"
+  }
+ ],
+ "audit": [
+  {
+   "group": "g0",
+   "n": 5
+  }
+ ],
+ "hints": [
+  {
+   "group": "g0",
+   "n": 1,
+   "hint": "[tsb-hint-v1] one score jump +780 at 296.2 s: fits plain single only"
+  },
+  {
+   "group": "g0",
+   "n": 2,
+   "hint": "[tsb-hint-v1] one score jump +600 at 2617.1 s: fits both or neither"
+  },
+  {
+   "group": "g0",
+   "n": 3,
+   "hint": "[tsb-hint-v1] one score jump +776 at 2749.7 s: fits plain single only"
+  }
+ ],
+ "no_ocr": []
+}
