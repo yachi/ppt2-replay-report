@@ -1,0 +1,76 @@
+{
+ "cells": [
+  {
+   "id": "h003",
+   "player": "p1",
+   "field": "pieces",
+   "was": 156,
+   "value": 153,
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): the chain logged three phantom locks at 371.6 s (three events at one time, a B splice); the score shows 4 plain locks (+16 at 371.63, 371.80, 372.10; +12 at 372.47) between the quad (370.57) and the TSD (373.33) where the chain has 7. NEXT-queue recount: 153"
+  },
+  {
+   "id": "h012",
+   "player": "p1",
+   "field": "pieces",
+   "was": 287,
+   "value": 288,
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): a piece locked on the KO frame: score +1 at 1487.83 and +16 at 1487.90 (drop points), KO 1487.9"
+  },
+  {
+   "id": "h015",
+   "player": "p2",
+   "field": "pieces",
+   "was": 52,
+   "value": 53,
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): a piece locked on the KO frame: score +24 at 1623.83 (drop points, the sixth +24..28 step in 1.6 s), KO 1623.83"
+  },
+  {
+   "id": "h022",
+   "player": "p1",
+   "field": "pieces",
+   "was": 42,
+   "value": 43,
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): missed last lock: S spawned 2052.03, hard-dropped, locked 2052.24 (score +20), no line cleared (stack height unchanged; the +1950 at 2052.30 matches no visible clear)"
+  },
+  {
+   "id": "h031",
+   "player": "p1",
+   "field": "pieces",
+   "was": 227,
+   "value": 228,
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): a piece locked on the KO frame: score +14 at 2627.53 (drop points), KO 2627.53"
+  },
+  {
+   "id": "h004",
+   "player": "p1",
+   "field": "excluded",
+   "was": 0,
+   "value": 1,
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): uyeshota's board froze (connection lag before the next game's disconnect): 3 pieces in 28 s, so neither player's counts are real play"
+  },
+  {
+   "id": "h004",
+   "player": "p1",
+   "field": "reason",
+   "was": "",
+   "value": "game excluded: uyeshota's board froze (connection lag before the next game's disconnect): 3 pieces in 28 s, so neither player's counts are real play",
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): uyeshota's board froze (connection lag before the next game's disconnect): 3 pieces in 28 s, so neither player's counts are real play"
+  },
+  {
+   "id": "h004",
+   "player": "p2",
+   "field": "excluded",
+   "was": 0,
+   "value": 1,
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): uyeshota's board froze (connection lag before the next game's disconnect): 3 pieces in 28 s, so neither player's counts are real play"
+  },
+  {
+   "id": "h004",
+   "player": "p2",
+   "field": "reason",
+   "was": "",
+   "value": "game excluded: uyeshota's board froze (connection lag before the next game's disconnect): 3 pieces in 28 s, so neither player's counts are real play",
+   "source": "frame check (this thread, by eye with corr/tools/score.py and sheet.py): uyeshota's board froze (connection lag before the next game's disconnect): 3 pieces in 28 s, so neither player's counts are real play"
+  }
+ ]
+}
